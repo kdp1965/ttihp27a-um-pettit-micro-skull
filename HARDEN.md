@@ -50,4 +50,7 @@ The stripes are where the recipe puts them (0.8 um at centres 0.64, 2.16, 84.24 
 LEF's power pins are the two VPWR and two VGND Metal3 straps at 2.88-83.52 and nothing else, and
 the shuttle's `check_micro_tile` says OK. Precheck PASSED on its GDS. The gate-level bench passes on its netlist: 2,533,000 clocks against the model, 0
 mismatches (the testbench no longer wires power pins: the IHP netlist, final/nl, has none).
-Not promoted yet: Ken's word.
+
+PROMOTED (Ken, 2026-12-26: "Promote k1, create the repo and push"): `make promote RUN=runs/k1`;
+local_build/ is k1, `check_micro_tile` OK on local_build itself; the repository created on GitHub
+and pushed. Pending Tiny Tapeout's word on metal in the margins, as the MicroCPU and the ADPCM.
