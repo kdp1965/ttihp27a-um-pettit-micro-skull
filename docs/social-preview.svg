@@ -29,7 +29,7 @@
 <text class="t b" font-size="13" letter-spacing="2"><tspan x="212" y="498" fill="#ffe1f8">ONLY HALF IS STORED</tspan></text>
 <text class="t" font-size="12" letter-spacing="1.5" fill="#7c88a3"><tspan x="212" y="522">24 x 48 pixels as logic,</tspan><tspan x="212" y="542">mirrored about the centre line</tspan><tspan x="212" y="562">and shown at 4x</tspan></text>
 
-<text x="624" y="138" class="t b" font-size="17" fill="#22e6ff" letter-spacing="5.5">TINY TAPEOUT · ttgf26e · MICRO TILE</text>
+<text x="624" y="138" class="t b" font-size="17" fill="#22e6ff" letter-spacing="5.5">TINY TAPEOUT · ttihp27a · MICRO TILE</text>
 <path d="M564 196 H600 L624 172 H1232" fill="none" stroke="#1f3a66" stroke-width="2"/><circle cx="1238" cy="172" r="5" fill="none" stroke="#2b5490" stroke-width="2"/>
 <text x="618" y="282" class="t b" font-size="92" fill="url(#title)" filter="url(#tglow)" opacity=".55"><tspan>Micro</tspan><tspan>Skulls</tspan></text>
 <text x="618" y="282" class="t b" font-size="92"><tspan fill="#f4f8ff">Micro</tspan><tspan fill="url(#title)">Skulls</tspan></text>
@@ -42,8 +42,8 @@
 <path d="M564 560 H636 L660 538 H1232" fill="none" stroke="#1f3a66" stroke-width="2"/><circle cx="1238" cy="538" r="5" fill="none" stroke="#2b5490" stroke-width="2"/>
 <g class="t b" font-size="15" letter-spacing="1.5" text-anchor="middle">
   <rect x="624" y="562" width="176" height="36" rx="18" fill="#081a2c" stroke="#22e6ff" stroke-opacity=".6"/><text x="712" y="585" fill="#d9fbff">39 FLIP-FLOPS</text>
-  <rect x="814" y="562" width="156" height="36" rx="18" fill="#081a2c" stroke="#22e6ff" stroke-opacity=".6"/><text x="892" y="585" fill="#d9fbff">~240 GATES</text>
-  <rect x="984" y="562" width="100" height="36" rx="18" fill="#1c0a22" stroke="#ff4fd8" stroke-opacity=".6"/><text x="1034" y="585" fill="#ffe1f8">GF180</text>
+  <rect x="814" y="562" width="156" height="36" rx="18" fill="#081a2c" stroke="#22e6ff" stroke-opacity=".6"/><text x="892" y="585" fill="#d9fbff">235 GATES</text>
+  <rect x="984" y="562" width="100" height="36" rx="18" fill="#1c0a22" stroke="#ff4fd8" stroke-opacity=".6"/><text x="1034" y="585" fill="#ffe1f8">IHP</text>
 </g>
 <text x="1238" y="622" class="t" font-size="15" fill="#7c88a3" text-anchor="end" letter-spacing="2">Ken Pettit</text>
 </svg>
