@@ -1,0 +1,7 @@
+{
+  "//": "the design with every flop on the asynchronous reset (synthesis trial s2)",
+  "VERILOG_FILES": [
+    "dir::trials/tt_um_pettit_micro_skull_arst.v",
+    "dir::../src/skull_rom.v"
+  ]
+}

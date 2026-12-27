@@ -1,0 +1,13 @@
+{
+  "//": "The margin-stripe micro tile, as hardened for the MicroCPU (mc2e) and the ADPCM (ma1e) on ttihp27a (their HARDEN.md files): the template's Metal2 power stripe pairs sit 3.24-6.36 and 80.04-83.16 um into the core, where no cell can be placed (16 of 168 site columns, 9.5%); here the rows reach the edge sites (margins 1 site: core x 0.48-85.92) and a VPWR + VGND pair of 0.8 um stripes at the template's 0.72 um spacing sits in each 2.88 um die margin instead (VPWR 0.24-1.04 + VGND 1.76-2.56 left, VPWR 83.84-84.64 + VGND 85.36-86.16 right; pdngen centre 0.64 = 0.48 + 0.16, pitch 83.60; two Via1 cuts a crossing). Every rail is fed at both ends, as on the template tile. Hard placement blockages keep every cell inside the template's core 2.88-83.52 (flow.py Tile.PlacementBlockages): the usable core is all 4877 um2. Pending Tiny Tapeout's word on metal in the margins.",
+  "LEFT_MARGIN_MULT": 1,
+  "RIGHT_MARGIN_MULT": 1,
+  "PDN_VWIDTH": 0.8,
+  "PDN_VOFFSET": 0.16,
+  "PDN_VSPACING": 0.72,
+  "PDN_VPITCH": 83.60,
+  "HARD_PLACEMENT_BLOCKAGES": [[0, 0, 2.88, 68.04], [83.52, 0, 86.4, 68.04]],
+  "//pins": "The LEF's Metal3 power pins kept at the template's strap extent 2.88-83.52 (the shuttle's micro_container.py check_micro_tile admits a tile only with them exactly there; Magic declares the whole strap the pin, so the strap ends in the margins become obstructions), and the Metal2 stripes, which Magic also declares as ports, made obstructions too (the container connects on Metal3 only; the precheck wants every power port 1.0 um wide): flow.py Tile.TemplatePowerPins, lef_template_pins.py.",
+  "TEMPLATE_POWER_PIN_X": [2.88, 83.52],
+  "TEMPLATE_POWER_OBS_LAYERS": ["Metal2"]
+}
